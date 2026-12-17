@@ -2,6 +2,7 @@
 
 # Analytic nuclear gradients for machine-learned orbital-free DFT
 
+[![paper](https://img.shields.io/badge/J._Chem._Theory_Comput.-10.1021%2Facs.jctc.6c01673-b31b1b)](https://doi.org/10.1021/acs.jctc.6c01673)
 [![python](https://img.shields.io/badge/-Python_3.11--3.13-blue?logo=python&logoColor=white)](https://github.com/pre-commit/pre-commit)
 [![pytorch](https://img.shields.io/badge/PyTorch_2.8-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/get-started/locally/)
 [![lightning](https://img.shields.io/badge/-Lightning_2.5-792ee5?logo=pytorchlightning&logoColor=white)](https://pytorchlightning.ai/)
@@ -16,6 +17,9 @@
 This repository provides data-generation, training, density-optimization, and geometry-optimization
 workflows for developing and evaluating machine-learned orbital-free density functional theory
 (ML-OFDFT).
+It accompanies the paper
+[*Analytic nuclear gradients for machine-learned orbital-free DFT*](https://doi.org/10.1021/acs.jctc.6c01673),
+published in the Journal of Chemical Theory and Computation.
 
 ## Quickstart
 
@@ -78,6 +82,21 @@ make docs
 ```
 
 The generated documentation is available at `docs/build/html/index.html`.
+
+## Citation
+
+If you use this code or the trained models, please cite:
+
+```bibtex
+@article{kaczun2026analytic,
+  title   = {{Analytic Nuclear Gradients for Machine-Learned Orbital-Free DFT}},
+  author  = {Kaczun, Tobias and Gehrig, Christof A. and Klockow, Manuel V. and Hamprecht, Fred A. and Dreuw, Andreas},
+  journal = {J. Chem. Theory Comput.},
+  year    = {2026},
+  doi     = {10.1021/acs.jctc.6c01673},
+  url     = {https://doi.org/10.1021/acs.jctc.6c01673}
+}
+```
 
 ## Third-party licenses
 
