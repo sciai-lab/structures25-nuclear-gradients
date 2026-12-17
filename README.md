@@ -11,7 +11,9 @@
 
 </div>
 
-<img src="docs/figure1.png" alt="Overview of analytic nuclear gradients and geometry optimization in ML-OFDFT" width="100%">
+<p align="center">
+  <img src="docs/toc.png" alt="Geometry optimization in ML-OFDFT with analytic nuclear gradients" width="75%">
+</p>
 
 This repository provides data-generation, training, density-optimization, and geometry-optimization
 workflows for developing and evaluating machine-learned orbital-free density functional theory
