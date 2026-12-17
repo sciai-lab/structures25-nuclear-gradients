@@ -21,6 +21,8 @@ workflows for developing and evaluating machine-learned orbital-free density fun
 It accompanies the paper
 [*Analytic nuclear gradients for machine-learned orbital-free DFT*](https://doi.org/10.1021/acs.jctc.6c01673),
 published in the Journal of Chemical Theory and Computation.
+The code builds on [STRUCTURES25](https://github.com/sciai-lab/structures25)
+([Remme et al., *J. Am. Chem. Soc.* 2025](https://doi.org/10.1021/jacs.5c06219)).
 
 ## Quickstart
 
